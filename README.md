@@ -1,3 +1,5 @@
+> **⚠️ This project is no longer maintained.**
+
 <p align="center">
 <img width=50% src="https://alteryx-oss-web-images.s3.amazonaws.com/evalml_horizontal.svg" alt="EvalML" />
 </p>
